@@ -81,11 +81,6 @@
   color: var(--ink);
 }
 
-.sign.open {
-  background: var(--metro);
-  color: #fff;
-}
-
 @keyframes blink {
   50% {
     opacity: 0.25;

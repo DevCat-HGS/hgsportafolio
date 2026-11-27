@@ -112,7 +112,6 @@ export interface Copy {
   heroName: readonly [string, string];
   heroDek: string;
   heroNow: string;
-  heroOpen: string;
   heroMeta: readonly string[];
   heroStats: readonly Stat[];
   resultLabel: string;

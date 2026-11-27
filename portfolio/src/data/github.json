@@ -6,12 +6,12 @@
       "percent": 75
     },
     {
-      "name": "HTML",
+      "name": "JavaScript",
       "percent": 9
     },
     {
-      "name": "JavaScript",
-      "percent": 9
+      "name": "HTML",
+      "percent": 8
     },
     {
       "name": "CSS",
@@ -22,5 +22,5 @@
       "percent": 1
     }
   ],
-  "lastPush": "2026-11-02"
+  "lastPush": "2026-11-23"
 }

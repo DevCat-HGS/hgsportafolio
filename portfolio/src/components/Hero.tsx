@@ -26,10 +26,6 @@ export function Hero({ t }: { t: Copy }) {
                 <i aria-hidden="true" />
                 {t.heroNow}
               </a>
-              <p className="sign open">
-                <i aria-hidden="true" />
-                {t.heroOpen}
-              </p>
             </div>
           </div>
           <dl className="stats">
