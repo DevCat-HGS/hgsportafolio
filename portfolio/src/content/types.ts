@@ -20,8 +20,12 @@ export interface Chapter {
   label: string;
 }
 
+export type ProjectCategory = "empresas" | "microempresas" | "academicos";
+
 export interface Project {
   id: string;
+  /** Group of the client work this project belongs to. Own products ignore it. */
+  category?: ProjectCategory;
   tag: string;
   title: string;
   dek: string;
@@ -146,8 +150,6 @@ export interface Copy {
   selectedTitle: string;
   selectedLead: string;
   projects: readonly Project[];
-  projectsMore: string;
-  projectsLess: string;
   credEyebrow: string;
   credTitle: string;
   credLead: string;
@@ -182,12 +184,11 @@ export interface Copy {
   caseLink: string;
   /** Link from a project card to its public repository. */
   codeLink: string;
-  /** Home page band that promotes DevPanel, my own open-source project. */
   /** Subsection of my own products, shown before the client work. */
   ownTitle: string;
   ownLead: string;
-  /** Subsection of the work for clients and institutions. */
-  clientTitle: string;
+  /** Heading of each category of client work. */
+  categories: Record<ProjectCategory, { title: string; lead: string }>;
   /** Download button of an own product that is an app. */
   downloadLabel: string;
   /** Button to an own product's live audit page. */

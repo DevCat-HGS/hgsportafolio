@@ -4,16 +4,6 @@
   gap: 4rem 2rem;
 }
 
-.work[hidden] {
-  display: none;
-}
-
-.work-more {
-  display: flex;
-  justify-content: center;
-  margin: 3rem 0;
-}
-
 .project {
   display: flex;
   flex-direction: column;

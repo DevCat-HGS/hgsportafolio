@@ -1,5 +1,5 @@
-import { useState, type CSSProperties } from "react";
-import type { Copy, Project } from "../content";
+import type { CSSProperties } from "react";
+import type { Copy, Project, ProjectCategory } from "../content";
 import { lineStyle, METRO_LINES } from "../lib/metro";
 import { Img } from "./Img";
 import { asset } from "../lib/asset";
@@ -148,6 +148,17 @@ function OwnProject({ p, t }: { p: Project; t: Copy }) {
           </ul>
         ) : null}
         <div className="own-project-links">
+          {p.href ? (
+            <a
+              className="side-cta primary"
+              href={p.href}
+              target="_blank"
+              rel="noreferrer"
+              data-umami-event={`project-${p.id}`}
+            >
+              {t.visit} ↗
+            </a>
+          ) : null}
           {p.caseHref ? (
             <a className="side-cta primary" href={p.caseHref} data-umami-event={`case-${p.id}`}>
               {t.caseLink} →
@@ -205,13 +216,12 @@ function OwnProject({ p, t }: { p: Project; t: Copy }) {
   );
 }
 
+const CATEGORIES: readonly ProjectCategory[] = ["empresas", "microempresas", "academicos"];
+
 export function Projects({ t }: { t: Copy }) {
-  const [showAll, setShowAll] = useState(false);
   const own = t.projects.filter((p) => p.own);
-  // El índice sale de la lista de clientes completa para que cada tarjeta conserve su línea de metro al desplegar.
+  // El índice sale de la lista de clientes completa para que cada tarjeta conserve su línea de metro.
   const cards = t.projects.filter((p) => !p.own).map((p, idx) => ({ p, idx }));
-  const featured = cards.filter(({ p }) => p.featured);
-  const rest = cards.filter(({ p }) => !p.featured);
 
   return (
     <section className="section" id="selected">
@@ -220,6 +230,23 @@ export function Projects({ t }: { t: Copy }) {
           <h2 className="display">{t.selectedTitle}</h2>
           <p className="lede">{t.selectedLead}</p>
         </div>
+        {CATEGORIES.map((c) => {
+          const group = cards.filter(({ p }) => p.category === c);
+          if (group.length === 0) return null;
+          return (
+            <div className="work-group" key={c} aria-labelledby={`cat-${c}`}>
+              <div className="work-group-head">
+                <h3 id={`cat-${c}`}>{t.categories[c].title}</h3>
+                <p>{t.categories[c].lead}</p>
+              </div>
+              <div className="work">
+                {group.map(({ p, idx }) => (
+                  <ProjectCard key={p.id} p={p} idx={idx} t={t} />
+                ))}
+              </div>
+            </div>
+          );
+        })}
         {own.length > 0 ? (
           <div className="work-group" aria-labelledby="own-title">
             <div className="work-group-head">
@@ -232,34 +259,6 @@ export function Projects({ t }: { t: Copy }) {
               ))}
             </div>
           </div>
-        ) : null}
-        <div className="work-group-head">
-          <h3>{t.clientTitle}</h3>
-        </div>
-        <div className="work">
-          {featured.map(({ p, idx }) => (
-            <ProjectCard key={p.id} p={p} idx={idx} t={t} />
-          ))}
-        </div>
-        {rest.length > 0 ? (
-          <>
-            <div className="work-more">
-              <button
-                type="button"
-                className="social-btn"
-                onClick={() => setShowAll((v) => !v)}
-                aria-expanded={showAll}
-                aria-controls="more-projects"
-              >
-                {showAll ? t.projectsLess : t.projectsMore}
-              </button>
-            </div>
-            <div className="work" id="more-projects" hidden={!showAll}>
-              {rest.map(({ p, idx }) => (
-                <ProjectCard key={p.id} p={p} idx={idx} t={t} />
-              ))}
-            </div>
-          </>
         ) : null}
         <p className="legal">{t.trademarkNote}</p>
       </div>

@@ -170,9 +170,7 @@
     ],
     "selectedEyebrow": "05  —  Proyectos",
     "selectedTitle": "Software que he desarrollado.",
-    "selectedLead": "Dos productos propios, hechos de principio a fin, y ocho proyectos para clientes e instituciones: IA empresarial, comercio local, operación académica, juegos y sensores.",
-    "projectsMore": "Ver más proyectos",
-    "projectsLess": "Ver menos proyectos",
+    "selectedLead": "Nueve proyectos agrupados por quién los necesitó (empresas, microempresas y proyectos académicos) y, al final, mis productos propios.",
     "credEyebrow": "06  —  Credenciales",
     "credTitle": "Formación y credenciales.",
     "credLead": "Títulos, cursos y reconocimientos obtenidos en el camino.",
@@ -342,7 +340,20 @@
     "downloadLabel": "Descargar para Windows",
     "ownTitle": "Proyectos propios",
     "ownLead": "Míos de principio a fin: diseño, código, pruebas, publicación y operación.",
-    "clientTitle": "Para clientes e instituciones",
+    "categories": {
+      "empresas": {
+        "title": "Empresas",
+        "lead": "Software para compañías: IA sobre SAP, comercio, juegos en tiempo real y paneles de operación."
+      },
+      "microempresas": {
+        "title": "Microempresas",
+        "lead": "Sitios y sistemas a la medida de negocios pequeños, hechos para que el dueño los use solo."
+      },
+      "academicos": {
+        "title": "Académicos",
+        "lead": "Proyectos de mi formación en el SENA, construidos para resolver problemas reales."
+      }
+    },
     "audit": {
       "eyebrow": "¿Eres reclutador?",
       "title": "No me creas: compruébalo.",
@@ -538,9 +549,7 @@
     ],
     "selectedEyebrow": "05  —  Projects",
     "selectedTitle": "Software I have built.",
-    "selectedLead": "Two products of my own, built end to end, and eight projects for clients and institutions: enterprise AI, local commerce, academic ops, games and sensors.",
-    "projectsMore": "See more projects",
-    "projectsLess": "See fewer projects",
+    "selectedLead": "Nine projects grouped by who needed them (companies, micro-businesses and academic work) and, at the end, my own products.",
     "credEyebrow": "06  —  Credentials",
     "credTitle": "Education and credentials.",
     "credLead": "Degrees, courses and recognitions earned along the way.",
@@ -708,9 +717,22 @@
     "caseLink": "Read the case study",
     "codeLink": "View code",
     "downloadLabel": "Download for Windows",
-    "ownTitle": "My own products",
+    "ownTitle": "My own projects",
     "ownLead": "Mine from start to finish: design, code, tests, releases and operations.",
-    "clientTitle": "For clients and institutions",
+    "categories": {
+      "empresas": {
+        "title": "Companies",
+        "lead": "Software for companies: AI on SAP, commerce, real-time games and operations dashboards."
+      },
+      "microempresas": {
+        "title": "Micro-businesses",
+        "lead": "Tailor-made sites and systems for small businesses, built so the owner can run them alone."
+      },
+      "academicos": {
+        "title": "Academic",
+        "lead": "Projects from my SENA training, built to solve real problems."
+      }
+    },
     "audit": {
       "eyebrow": "Are you a recruiter?",
       "title": "Don’t take my word for it: check.",

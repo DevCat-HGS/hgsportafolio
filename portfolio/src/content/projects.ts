@@ -1,5 +1,5 @@
 import data from "./data/projects.json";
-import type { Locale, Project } from "./types";
+import type { Locale, Project, ProjectCategory } from "./types";
 
 /** Text that changes with the language; everything else in an entry is shared by both. */
 type ProjectText = Pick<Project, "tag" | "title" | "dek" | "result" | "alt" | "client">;
@@ -10,6 +10,8 @@ type ProjectText = Pick<Project, "tag" | "title" | "dek" | "result" | "alt" | "c
  */
 export interface ProjectEntry {
   id: string;
+  /** Category of client work: empresas, microempresas or academicos. */
+  category?: ProjectCategory | null;
   /** Kept in the file but left off the site. */
   hidden?: boolean | null;
   featured?: boolean | null;
@@ -57,6 +59,7 @@ export function projectsFrom(entries: readonly ProjectEntry[], locale: Locale): 
       const t = p[locale];
       const project: Project = {
         id: p.id,
+        category: p.category || undefined,
         tag: text(t.tag) ?? "",
         title: text(t.title) ?? "",
         dek: text(t.dek) ?? "",

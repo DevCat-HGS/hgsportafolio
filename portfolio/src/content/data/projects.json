@@ -1,44 +1,276 @@
 {
   "projects": [
     {
-      "id": "devpanel",
+      "id": "aria",
+      "category": "empresas",
       "featured": true,
-      "shot": "shots/devpanel.webp",
-      "code": "https://github.com/DevCat-HGS/DevPanel",
-      "hue": 230,
+      "shot": "shots/aria.webp",
+      "clientHref": "https://arixgroup.com.co/",
+      "hue": 265,
       "stack": [
-        "Electron",
-        "TypeScript",
+        "AWS",
+        "Lambda",
+        "Bedrock",
+        "S3 Vectors",
         "Python",
-        "OpenCV"
+        "React"
       ],
       "es": {
-        "tag": "Proyecto personal, Código abierto",
-        "title": "DevPanel",
-        "dek": "Mi app de escritorio de código abierto: tus repos de GitHub, tus proyectos locales, herramientas y Claude Code en un solo panel que se abre con tu rostro.",
-        "result": "Código abierto · pruebas e2e sobre Electron en CI",
-        "alt": "Inicio de DevPanel con builds fallando, pull requests y actividad reciente",
+        "tag": "IA generativa, SAP",
+        "title": "ARIA",
+        "dek": "Asistente de soporte SAP que responde desde más de 13.000 SAP Notes con Bedrock y RAG sobre AWS serverless. En el equipo hice la interfaz de chat, el panel de fuentes, la capa de API y la documentación.",
+        "result": "Respuesta completa en 5,9 s (antes 16,7 s)",
+        "alt": "Captura del asistente ARIA: chat de soporte SAP con consultas sugeridas",
+        "client": "Arix Group"
+      },
+      "en": {
+        "tag": "Generative AI, SAP",
+        "title": "ARIA",
+        "dek": "SAP support assistant that answers from more than 13,000 SAP Notes with Bedrock and RAG on serverless AWS. On the team I built the chat interface, the sources panel, the API layer and the documentation.",
+        "result": "Full answer in 5.9 s (was 16.7 s)",
+        "alt": "Screenshot of the ARIA assistant: SAP support chat with suggested queries",
+        "client": "Arix Group"
+      },
+      "case": "aria"
+    },
+    {
+      "id": "sabaneta",
+      "category": "empresas",
+      "featured": true,
+      "href": "https://hechoensabaneta.com",
+      "shot": "shots/sabaneta.webp",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Firebase",
+        "Google Cloud"
+      ],
+      "es": {
+        "tag": "Comercio",
+        "title": "Hecho en Sabaneta",
+        "dek": "Plataforma de comercio local: directorio, catálogo, carrito y eventos del municipio.",
+        "result": "Entregado al cliente",
+        "alt": "Captura de la página de inicio de Hecho en Sabaneta"
+      },
+      "en": {
+        "tag": "Commerce",
+        "title": "Hecho en Sabaneta",
+        "dek": "Local commerce platform: directory, catalog, cart, and events for the municipality.",
+        "result": "Delivered to the client",
+        "alt": "Screenshot of the Hecho en Sabaneta home page"
+      }
+    },
+    {
+      "id": "cashwin",
+      "category": "empresas",
+      "hue": 25,
+      "stack": [
+        "Unity",
+        "C#",
+        "Photon"
+      ],
+      "es": {
+        "tag": "Juego",
+        "title": "CashWin",
+        "dek": "Dados multijugador en tiempo real. Photon PUN 2, MercadoPago, Unity y C#.",
+        "result": "Juego en tiempo real, pagos reales",
+        "client": "Inversiones Amazónica S.A.S."
+      },
+      "en": {
+        "tag": "Game",
+        "title": "CashWin",
+        "dek": "Realtime multiplayer dice. Photon PUN 2, MercadoPago, Unity and C#.",
+        "result": "Realtime play, real payments",
+        "client": "Inversiones Amazónica S.A.S."
+      }
+    },
+    {
+      "id": "chaman",
+      "category": "empresas",
+      "hue": 300,
+      "stack": [
+        "React",
+        "Supabase",
+        "Make"
+      ],
+      "es": {
+        "tag": "IA, Ops",
+        "title": "Chaman Tarot",
+        "dek": "Dashboard de lecturas. Predicciones con IA, automatización con Make, datos en Supabase.",
+        "result": "IA y automatización, un panel",
+        "client": "Inversiones Amazónica S.A.S."
+      },
+      "en": {
+        "tag": "AI, Ops",
+        "title": "Chaman Tarot",
+        "dek": "Dashboard for readings. Predictions via AI, automation with Make, data on Supabase.",
+        "result": "AI and automation, one panel",
+        "client": "Inversiones Amazónica S.A.S."
+      }
+    },
+    {
+      "id": "arcoiris",
+      "category": "microempresas",
+      "href": "https://arcoiriszapateria.com",
+      "shot": "shots/arcoiris.webp",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Firebase",
+        "Google Cloud"
+      ],
+      "es": {
+        "tag": "Servicios, En vivo",
+        "title": "Arcoiris Zapatería",
+        "dek": "Sitio de servicios para un taller familiar en Medellín. Más de cincuenta oficios, antes/después, diagnóstico guiado a WhatsApp.",
+        "result": "En vivo · contactos por WhatsApp",
+        "alt": "Captura de la página de inicio de Arcoiris Zapatería"
+      },
+      "en": {
+        "tag": "Services, Live",
+        "title": "Arcoiris Zapatería",
+        "dek": "Service site for a family workshop in Medellín. Fifty-plus trades, before/after, guided diagnosis to WhatsApp.",
+        "result": "Live · leads via WhatsApp",
+        "alt": "Screenshot of the Arcoiris Zapatería home page"
+      }
+    },
+    {
+      "id": "farmacia",
+      "category": "microempresas",
+      "hue": 170,
+      "stack": [
+        "React",
+        "MongoDB"
+      ],
+      "es": {
+        "tag": "Interno",
+        "title": "Farmacia Admin",
+        "dek": "Inventario, ventas y reportes privados para farmacias.",
+        "result": "Inventario, ventas, reportes",
+        "client": "Droguería Medifarma"
+      },
+      "en": {
+        "tag": "Internal",
+        "title": "Farmacia Admin",
+        "dek": "Private inventory, sales, and reporting for pharmacies.",
+        "result": "Inventory, sales, reports",
+        "client": "Droguería Medifarma"
+      }
+    },
+    {
+      "id": "pos-core",
+      "category": "microempresas",
+      "href": "https://saas-pos-core.web.app/",
+      "hue": 160,
+      "stack": [
+        "SaaS",
+        "POS",
+        "Firebase"
+      ],
+      "es": {
+        "tag": "SaaS, POS",
+        "title": "Commerce POS",
+        "dek": "Punto de venta como servicio para comercios pequeños.",
+        "result": "En vivo",
+        "alt": "Captura de Commerce POS"
+      },
+      "en": {
+        "tag": "SaaS, POS",
+        "title": "Commerce POS",
+        "dek": "Point of sale as a service for small shops.",
+        "result": "Live",
+        "alt": "Screenshot of Commerce POS"
+      }
+    },
+    {
+      "id": "sena",
+      "category": "academicos",
+      "href": "https://senacloud.netlify.app/",
+      "institutional": true,
+      "logo": "sena-logo.svg",
+      "hue": 150,
+      "stack": [
+        "TypeScript",
+        "React",
+        "MongoDB"
+      ],
+      "es": {
+        "tag": "Plataforma, En vivo",
+        "title": "SENA Cloud",
+        "dek": "Operación académica y administrativa para instructores, admins y superadmins.",
+        "result": "En vivo · tres roles de usuario",
+        "client": "Desarrollado durante mi formación en el SENA"
+      },
+      "en": {
+        "tag": "Platform, Live",
+        "title": "SENA Cloud",
+        "dek": "Academic and administrative ops for instructors, admins, and superadmins.",
+        "result": "Live · three user roles",
+        "client": "Built during my training at SENA"
+      },
+      "code": "https://github.com/DevCat-HGS/sena-cloud"
+    },
+    {
+      "id": "sensores",
+      "category": "academicos",
+      "institutional": true,
+      "logo": "sena-logo.svg",
+      "hue": 195,
+      "stack": [
+        "Arduino",
+        "C++",
+        "IoT"
+      ],
+      "es": {
+        "tag": "IoT",
+        "title": "SensoresAPP",
+        "dek": "Alerta temprana de inundaciones con Arduino para comunidades cercanas.",
+        "result": "Alertas por sensores",
+        "client": "Desarrollado durante mi formación en el SENA"
+      },
+      "en": {
+        "tag": "IoT",
+        "title": "SensoresAPP",
+        "dek": "Arduino flood early-warning for nearby communities.",
+        "result": "Sensor-driven alerts",
+        "client": "Built during my training at SENA"
+      },
+      "code": "https://github.com/DevCat-HGS/sensores-app"
+    },
+    {
+      "id": "imeon",
+      "own": true,
+      "href": "https://imeon.shop/",
+      "hue": 200,
+      "stack": [
+        "SaaS",
+        "Inventario por IMEI",
+        "POS"
+      ],
+      "es": {
+        "tag": "Proyecto propio, SaaS",
+        "title": "IMEON",
+        "dek": "Mi SaaS de inventario por IMEI y punto de venta para tiendas de celulares en Colombia: inventario, ventas, caja, garantías, permutas y cartera.",
+        "result": "En vivo · prueba gratis de 7 días",
+        "alt": "Página de inicio de IMEON, inventario por IMEI y POS para tiendas de celulares",
         "points": [
-          "Login facial con prueba anti-foto, sin guardar fotos",
-          "Instalador propio y actualizaciones automáticas por canal",
-          "Código abierto con pruebas e2e sobre la app real"
+          "Cada celular controlado por su IMEI",
+          "Ventas, caja, garantías, permutas y cartera en un solo sistema",
+          "Producto propio con prueba gratis de 7 días"
         ]
       },
       "en": {
-        "tag": "Personal project, Open source",
-        "title": "DevPanel",
-        "dek": "My open-source desktop app: your GitHub repos, local projects, tools and Claude Code in one panel that opens with your face.",
-        "result": "Open source · e2e tests on Electron in CI",
-        "alt": "DevPanel home with failing builds, pull requests and recent activity",
+        "tag": "Own project, SaaS",
+        "title": "IMEON",
+        "dek": "My SaaS for IMEI inventory and point of sale for phone shops in Colombia: inventory, sales, cash register, warranties, trade-ins and receivables.",
+        "result": "Live · 7-day free trial",
+        "alt": "IMEON home page, IMEI inventory and POS for phone shops",
         "points": [
-          "Face sign-in with an anti-photo check, no photos stored",
-          "Custom installer and automatic updates by channel",
-          "Open source, with e2e tests on the real app"
+          "Every phone tracked by its IMEI",
+          "Sales, cash, warranties, trade-ins and receivables in one system",
+          "My own product with a 7-day free trial"
         ]
-      },
-      "case": "devpanel",
-      "own": true,
-      "download": "https://github.com/DevCat-HGS/DevPanel/releases/tag/installer"
+      }
     },
     {
       "id": "portafolio",
@@ -79,210 +311,6 @@
       },
       "case": "portafolio",
       "own": true
-    },
-    {
-      "id": "sabaneta",
-      "featured": true,
-      "href": "https://hechoensabaneta.com",
-      "shot": "shots/sabaneta.webp",
-      "stack": [
-        "TypeScript",
-        "Next.js",
-        "Firebase",
-        "Google Cloud"
-      ],
-      "es": {
-        "tag": "Comercio",
-        "title": "Hecho en Sabaneta",
-        "dek": "Plataforma de comercio local: directorio, catálogo, carrito y eventos del municipio.",
-        "result": "Entregado al cliente",
-        "alt": "Captura de la página de inicio de Hecho en Sabaneta"
-      },
-      "en": {
-        "tag": "Commerce",
-        "title": "Hecho en Sabaneta",
-        "dek": "Local commerce platform: directory, catalog, cart, and events for the municipality.",
-        "result": "Delivered to the client",
-        "alt": "Screenshot of the Hecho en Sabaneta home page"
-      }
-    },
-    {
-      "id": "aria",
-      "featured": true,
-      "shot": "shots/aria.webp",
-      "clientHref": "https://arixgroup.com.co/",
-      "hue": 265,
-      "stack": [
-        "AWS",
-        "Lambda",
-        "Bedrock",
-        "S3 Vectors",
-        "Python",
-        "React"
-      ],
-      "es": {
-        "tag": "IA generativa, SAP",
-        "title": "ARIA",
-        "dek": "Asistente de soporte SAP que responde desde más de 13.000 SAP Notes con Bedrock y RAG sobre AWS serverless. En el equipo hice la interfaz de chat, el panel de fuentes, la capa de API y la documentación.",
-        "result": "Respuesta completa en 5,9 s (antes 16,7 s)",
-        "alt": "Captura del asistente ARIA: chat de soporte SAP con consultas sugeridas",
-        "client": "Arix Group"
-      },
-      "en": {
-        "tag": "Generative AI, SAP",
-        "title": "ARIA",
-        "dek": "SAP support assistant that answers from more than 13,000 SAP Notes with Bedrock and RAG on serverless AWS. On the team I built the chat interface, the sources panel, the API layer and the documentation.",
-        "result": "Full answer in 5.9 s (was 16.7 s)",
-        "alt": "Screenshot of the ARIA assistant: SAP support chat with suggested queries",
-        "client": "Arix Group"
-      },
-      "case": "aria"
-    },
-    {
-      "id": "arcoiris",
-      "href": "https://arcoiriszapateria.com",
-      "shot": "shots/arcoiris.webp",
-      "stack": [
-        "TypeScript",
-        "Next.js",
-        "Firebase",
-        "Google Cloud"
-      ],
-      "es": {
-        "tag": "Servicios, En vivo",
-        "title": "Arcoiris Zapatería",
-        "dek": "Sitio de servicios para un taller familiar en Medellín. Más de cincuenta oficios, antes/después, diagnóstico guiado a WhatsApp.",
-        "result": "En vivo · contactos por WhatsApp",
-        "alt": "Captura de la página de inicio de Arcoiris Zapatería"
-      },
-      "en": {
-        "tag": "Services, Live",
-        "title": "Arcoiris Zapatería",
-        "dek": "Service site for a family workshop in Medellín. Fifty-plus trades, before/after, guided diagnosis to WhatsApp.",
-        "result": "Live · leads via WhatsApp",
-        "alt": "Screenshot of the Arcoiris Zapatería home page"
-      }
-    },
-    {
-      "id": "sena",
-      "href": "https://senacloud.netlify.app/",
-      "institutional": true,
-      "logo": "sena-logo.svg",
-      "hue": 150,
-      "stack": [
-        "TypeScript",
-        "React",
-        "MongoDB"
-      ],
-      "es": {
-        "tag": "Plataforma, En vivo",
-        "title": "SENA Cloud",
-        "dek": "Operación académica y administrativa para instructores, admins y superadmins.",
-        "result": "En vivo · tres roles de usuario",
-        "client": "Desarrollado durante mi formación en el SENA"
-      },
-      "en": {
-        "tag": "Platform, Live",
-        "title": "SENA Cloud",
-        "dek": "Academic and administrative ops for instructors, admins, and superadmins.",
-        "result": "Live · three user roles",
-        "client": "Built during my training at SENA"
-      },
-      "code": "https://github.com/DevCat-HGS/sena-cloud"
-    },
-    {
-      "id": "cashwin",
-      "hue": 25,
-      "stack": [
-        "Unity",
-        "C#",
-        "Photon"
-      ],
-      "es": {
-        "tag": "Juego",
-        "title": "CashWin",
-        "dek": "Dados multijugador en tiempo real. Photon PUN 2, MercadoPago, Unity y C#.",
-        "result": "Juego en tiempo real, pagos reales",
-        "client": "Inversiones Amazónica S.A.S."
-      },
-      "en": {
-        "tag": "Game",
-        "title": "CashWin",
-        "dek": "Realtime multiplayer dice. Photon PUN 2, MercadoPago, Unity and C#.",
-        "result": "Realtime play, real payments",
-        "client": "Inversiones Amazónica S.A.S."
-      }
-    },
-    {
-      "id": "sensores",
-      "institutional": true,
-      "logo": "sena-logo.svg",
-      "hue": 195,
-      "stack": [
-        "Arduino",
-        "C++",
-        "IoT"
-      ],
-      "es": {
-        "tag": "IoT",
-        "title": "SensoresAPP",
-        "dek": "Alerta temprana de inundaciones con Arduino para comunidades cercanas.",
-        "result": "Alertas por sensores",
-        "client": "Desarrollado durante mi formación en el SENA"
-      },
-      "en": {
-        "tag": "IoT",
-        "title": "SensoresAPP",
-        "dek": "Arduino flood early-warning for nearby communities.",
-        "result": "Sensor-driven alerts",
-        "client": "Built during my training at SENA"
-      },
-      "code": "https://github.com/DevCat-HGS/sensores-app"
-    },
-    {
-      "id": "farmacia",
-      "hue": 170,
-      "stack": [
-        "React",
-        "MongoDB"
-      ],
-      "es": {
-        "tag": "Interno",
-        "title": "Farmacia Admin",
-        "dek": "Inventario, ventas y reportes privados para farmacias.",
-        "result": "Inventario, ventas, reportes",
-        "client": "Droguería Medifarma"
-      },
-      "en": {
-        "tag": "Internal",
-        "title": "Farmacia Admin",
-        "dek": "Private inventory, sales, and reporting for pharmacies.",
-        "result": "Inventory, sales, reports",
-        "client": "Droguería Medifarma"
-      }
-    },
-    {
-      "id": "chaman",
-      "hue": 300,
-      "stack": [
-        "React",
-        "Supabase",
-        "Make"
-      ],
-      "es": {
-        "tag": "IA, Ops",
-        "title": "Chaman Tarot",
-        "dek": "Dashboard de lecturas. Predicciones con IA, automatización con Make, datos en Supabase.",
-        "result": "IA y automatización, un panel",
-        "client": "Inversiones Amazónica S.A.S."
-      },
-      "en": {
-        "tag": "AI, Ops",
-        "title": "Chaman Tarot",
-        "dek": "Dashboard for readings. Predictions via AI, automation with Make, data on Supabase.",
-        "result": "AI and automation, one panel",
-        "client": "Inversiones Amazónica S.A.S."
-      }
     }
   ]
 }
