@@ -18,7 +18,7 @@
       "es": {
         "tag": "IA generativa, SAP",
         "title": "ARIA",
-        "dek": "Asistente de soporte SAP que responde desde más de 13.000 SAP Notes con Bedrock y RAG sobre AWS serverless. En el equipo hice la interfaz de chat, el panel de fuentes, la capa de API y la documentación.",
+        "dek": "Un asistente de IA que responde dudas de SAP al instante, apoyado en más de 13.000 SAP Notes (Bedrock y RAG sobre AWS serverless). En el equipo hice la interfaz de chat, el panel de fuentes, la capa de API y la documentación.",
         "result": "Respuesta completa en 5,9 s (antes 16,7 s)",
         "alt": "Captura del asistente ARIA: chat de soporte SAP con consultas sugeridas",
         "client": "Arix Group"
@@ -26,7 +26,7 @@
       "en": {
         "tag": "Generative AI, SAP",
         "title": "ARIA",
-        "dek": "SAP support assistant that answers from more than 13,000 SAP Notes with Bedrock and RAG on serverless AWS. On the team I built the chat interface, the sources panel, the API layer and the documentation.",
+        "dek": "An AI assistant that answers SAP questions instantly, backed by 13,000+ SAP Notes (Bedrock and RAG on serverless AWS). On the team I built the chat interface, the sources panel, the API layer and the documentation.",
         "result": "Full answer in 5.9 s (was 16.7 s)",
         "alt": "Screenshot of the ARIA assistant: SAP support chat with suggested queries",
         "client": "Arix Group"
@@ -48,15 +48,15 @@
       "es": {
         "tag": "Comercio",
         "title": "Hecho en Sabaneta",
-        "dek": "Plataforma de comercio local: directorio, catálogo, carrito y eventos del municipio.",
-        "result": "Entregado al cliente",
+        "dek": "Un solo lugar para el comercio del municipio: directorio de negocios, catálogo, carrito de compras y eventos.",
+        "result": "En desarrollo de la mano con la Alcaldía de Sabaneta",
         "alt": "Captura de la página de inicio de Hecho en Sabaneta"
       },
       "en": {
         "tag": "Commerce",
         "title": "Hecho en Sabaneta",
-        "dek": "Local commerce platform: directory, catalog, cart, and events for the municipality.",
-        "result": "Delivered to the client",
+        "dek": "One place for the municipality's commerce: business directory, catalog, shopping cart and events.",
+        "result": "In development hand in hand with the Sabaneta city government",
         "alt": "Screenshot of the Hecho en Sabaneta home page"
       }
     },
@@ -72,15 +72,15 @@
       "es": {
         "tag": "Juego",
         "title": "CashWin",
-        "dek": "Dados multijugador en tiempo real. Photon PUN 2, MercadoPago, Unity y C#.",
-        "result": "Juego en tiempo real, pagos reales",
+        "dek": "Un juego de dados multijugador en tiempo real con pagos reales por MercadoPago, hecho con Unity, C# y Photon.",
+        "result": "Multijugador en tiempo real · pagos integrados",
         "client": "Inversiones Amazónica S.A.S."
       },
       "en": {
         "tag": "Game",
         "title": "CashWin",
-        "dek": "Realtime multiplayer dice. Photon PUN 2, MercadoPago, Unity and C#.",
-        "result": "Realtime play, real payments",
+        "dek": "A real-time multiplayer dice game with real payments through MercadoPago, built with Unity, C# and Photon.",
+        "result": "Real-time multiplayer · integrated payments",
         "client": "Inversiones Amazónica S.A.S."
       }
     },
@@ -98,14 +98,14 @@
       "es": {
         "tag": "Servicios, En vivo",
         "title": "Arcoiris Zapatería",
-        "dek": "Sitio de servicios para un taller familiar en Medellín. Más de cincuenta oficios, antes/después, diagnóstico guiado a WhatsApp.",
+        "dek": "Un taller familiar de Medellín ahora recibe clientes por internet: más de 50 oficios, galería antes/después y un diagnóstico guiado que termina en WhatsApp.",
         "result": "En vivo · contactos por WhatsApp",
         "alt": "Captura de la página de inicio de Arcoiris Zapatería"
       },
       "en": {
         "tag": "Services, Live",
         "title": "Arcoiris Zapatería",
-        "dek": "Service site for a family workshop in Medellín. Fifty-plus trades, before/after, guided diagnosis to WhatsApp.",
+        "dek": "A family workshop in Medellín now gets customers online: 50+ services, a before/after gallery and a guided diagnosis that ends in WhatsApp.",
         "result": "Live · leads via WhatsApp",
         "alt": "Screenshot of the Arcoiris Zapatería home page"
       }
@@ -121,15 +121,15 @@
       "es": {
         "tag": "Interno",
         "title": "Farmacia Admin",
-        "dek": "Inventario, ventas y reportes privados para farmacias.",
-        "result": "Inventario, ventas, reportes",
+        "dek": "Control de inventario, ventas y reportes para una droguería, en un panel privado.",
+        "result": "Inventario, ventas y reportes en un panel",
         "client": "Droguería Medifarma"
       },
       "en": {
         "tag": "Internal",
         "title": "Farmacia Admin",
-        "dek": "Private inventory, sales, and reporting for pharmacies.",
-        "result": "Inventory, sales, reports",
+        "dek": "Inventory, sales and reports for a pharmacy, in one private dashboard.",
+        "result": "Inventory, sales and reports in one dashboard",
         "client": "Droguería Medifarma"
       }
     },
@@ -146,7 +146,7 @@
       "es": {
         "tag": "SaaS, POS",
         "title": "Commerce POS",
-        "dek": "Punto de venta como servicio, desarrollado para DisSoluciones SAS.",
+        "dek": "Un punto de venta en la nube, hecho a la medida de DisSoluciones SAS.",
         "result": "En vivo",
         "alt": "Captura de Commerce POS",
         "client": "DisSoluciones SAS"
@@ -154,7 +154,7 @@
       "en": {
         "tag": "SaaS, POS",
         "title": "Commerce POS",
-        "dek": "Point of sale as a service, built for DisSoluciones SAS.",
+        "dek": "A cloud point of sale, built to measure for DisSoluciones SAS.",
         "result": "Live",
         "alt": "Screenshot of Commerce POS",
         "client": "DisSoluciones SAS"
@@ -175,14 +175,14 @@
       "es": {
         "tag": "Plataforma, En vivo",
         "title": "SENA Cloud",
-        "dek": "Operación académica y administrativa para instructores, admins y superadmins.",
+        "dek": "Plataforma web con tres roles (instructor, admin y superadmin) para operar la gestión académica y administrativa.",
         "result": "En vivo · tres roles de usuario",
         "client": "Desarrollado durante mi formación en el SENA"
       },
       "en": {
         "tag": "Platform, Live",
         "title": "SENA Cloud",
-        "dek": "Academic and administrative ops for instructors, admins, and superadmins.",
+        "dek": "A web platform with three roles (instructor, admin and superadmin) to run academic and administrative management.",
         "result": "Live · three user roles",
         "client": "Built during my training at SENA"
       },
@@ -202,15 +202,15 @@
       "es": {
         "tag": "IoT",
         "title": "SensoresAPP",
-        "dek": "Alerta temprana de inundaciones con Arduino para comunidades cercanas.",
-        "result": "Alertas por sensores",
+        "dek": "Sensores de nivel de agua con Arduino que avisan a comunidades cercanas antes de una inundación.",
+        "result": "Alerta temprana con sensores",
         "client": "Desarrollado durante mi formación en el SENA"
       },
       "en": {
         "tag": "IoT",
         "title": "SensoresAPP",
-        "dek": "Arduino flood early-warning for nearby communities.",
-        "result": "Sensor-driven alerts",
+        "dek": "Arduino water-level sensors that warn nearby communities before a flood.",
+        "result": "Early warning with sensors",
         "client": "Built during my training at SENA"
       },
       "code": "https://github.com/DevCat-HGS/sensores-app"
