@@ -85,9 +85,20 @@ function OwnProject({ p, t }: { p: Project; t: Copy }) {
           </ul>
         ) : null}
         <div className="own-project-links">
-          {p.href ? (
+          {p.trialHref ? (
             <a
               className="side-cta primary"
+              href={p.trialHref}
+              target="_blank"
+              rel="noreferrer"
+              data-umami-event={`trial-${p.id}`}
+            >
+              {t.trialLabel} ↗
+            </a>
+          ) : null}
+          {p.href ? (
+            <a
+              className={p.trialHref ? "side-cta" : "side-cta primary"}
               href={p.href}
               target="_blank"
               rel="noreferrer"

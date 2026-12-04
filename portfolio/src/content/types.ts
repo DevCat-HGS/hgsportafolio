@@ -49,6 +49,8 @@ export interface Project {
   points?: readonly string[];
   /** Where to download an own product, when it is an app. */
   downloadHref?: string;
+  /** Sign-up page of an own product that offers a free trial. */
+  trialHref?: string;
   /** Public page where anyone can audit the product live (health.hgsportafolio.site for this site). */
   healthHref?: string;
 }
@@ -186,6 +188,8 @@ export interface Copy {
   categories: Record<ProjectCategory, { title: string; lead: string }>;
   /** Download button of an own product that is an app. */
   downloadLabel: string;
+  /** Button to an own product's free-trial sign-up. */
+  trialLabel: string;
   /** Button to an own product's live audit page. */
   healthLabel: string;
   /** Invitation in the contact section to audit the site before getting in touch. */

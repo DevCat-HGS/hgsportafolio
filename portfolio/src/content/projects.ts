@@ -24,6 +24,8 @@ export interface ProjectEntry {
   code?: string | null;
   /** Download page of an own product that is an app. */
   download?: string | null;
+  /** Sign-up page of the product, when it offers a free trial. */
+  trial?: string | null;
   /** Public page where the product can be audited live. */
   health?: string | null;
   offline?: boolean | null;
@@ -81,6 +83,7 @@ export function projectsFrom(entries: readonly ProjectEntry[], locale: Locale): 
         points: t.points?.length ? t.points.map((s) => s.trim()).filter(Boolean) : undefined,
         downloadHref: text(p.download),
         healthHref: text(p.health),
+        trialHref: text(p.trial),
       };
       // Drop undefined keys so the objects match the hand-written ones the components were built against.
       return Object.fromEntries(Object.entries(project).filter(([, v]) => v !== undefined)) as unknown as Project;

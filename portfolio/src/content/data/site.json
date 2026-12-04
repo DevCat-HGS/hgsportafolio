@@ -374,7 +374,8 @@
     "healthLabel": "Auditar en vivo",
     "experienceTitle": "Experiencia",
     "experienceNow": "Actual",
-    "experiencePast": "Previo"
+    "experiencePast": "Previo",
+    "trialLabel": "Probar gratis"
   },
   "en": {
     "skip": "Skip to content",
@@ -751,6 +752,7 @@
     "healthLabel": "Audit it live",
     "experienceTitle": "Experience",
     "experienceNow": "Current",
-    "experiencePast": "Previous"
+    "experiencePast": "Previous",
+    "trialLabel": "Try it free"
   }
 }
