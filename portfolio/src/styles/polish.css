@@ -3,7 +3,7 @@
 .aside,
 .card .v,
 .beat p,
-.project .dek,
+.compact .dek,
 .legal {
   text-wrap: pretty;
 }

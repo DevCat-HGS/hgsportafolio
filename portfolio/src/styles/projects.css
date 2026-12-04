@@ -4,6 +4,43 @@
   gap: 4rem 2rem;
 }
 
+/* Categorías compactas: tarjetas cortas, de dos a tres por fila, sin captura. */
+.compact-grid {
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+}
+
+.compact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1.1rem 1.25rem 1.25rem;
+  border: 1px solid color-mix(in srgb, var(--ink) 18%, transparent);
+  border-left: 5px solid var(--lc, var(--ink));
+  border-radius: 10px;
+}
+
+.compact-top {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.compact h4 {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.1;
+}
+
+.compact p {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.compact .card-links {
+  margin-top: auto;
+}
+
 .project {
   display: flex;
   flex-direction: column;
@@ -103,7 +140,7 @@ a.project:focus-visible .media {
   line-height: 1;
 }
 
-.project .tag {
+.compact .tag {
   font-weight: 700;
   font-size: 0.9rem;
   color: var(--ink-dim);
@@ -122,7 +159,7 @@ a.project:focus-visible .media {
   line-height: 0.95;
 }
 
-.project .dek {
+.compact .dek {
   margin: 0;
   max-width: 34rem;
   color: var(--ink-dim);
@@ -195,4 +232,122 @@ a.project:hover .visit {
 .card-links .visit:hover,
 .card-links .visit:focus-visible {
   background: var(--signal);
+}
+
+/* Categorías como pestañas: solo se ve una a la vez para no alargar la página. */
+.cat-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 1.25rem;
+  padding-top: 1rem;
+  border-top: 4px solid var(--ink);
+}
+
+.cat-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1.1rem;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cat-tab span {
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+.cat-tab[aria-selected="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.cat-tab:focus-visible {
+  outline: 3px solid var(--signal);
+  outline-offset: 2px;
+}
+
+.cat-lead {
+  margin: 0 0 1.25rem;
+  max-width: 60ch;
+  color: var(--ink-dim);
+}
+
+.cat-tabs.plain {
+  padding-top: 0;
+  border-top: 0;
+}
+
+/* El interruptor sobre fondo oscuro (Experiencia) y la cabecera que lo acompaña. */
+.dark .cat-tab {
+  border-color: var(--paper);
+  color: var(--paper);
+}
+
+.dark .cat-tab[aria-selected="true"] {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.exp-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  margin-bottom: 2rem;
+}
+
+.exp-head .cat-tabs {
+  margin: 0;
+}
+
+/* Mitsubishi sobre fondo oscuro: las líneas de cada paso dejan de ser tinta sobre tinta. */
+.dark .beat {
+  border-top-color: rgba(255, 255, 255, 0.25);
+}
+
+.dark .beat:last-child {
+  border-bottom-color: rgba(255, 255, 255, 0.25);
+}
+
+.dark .beat p {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.dark .tenure-sticky {
+  margin-top: 0;
+}
+
+.dark .beat {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.dark .beat:last-child {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.dark .beat h3 {
+  color: var(--paper);
+}
+
+.dark .status.past {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  color: var(--paper);
+}
+
+.dark .company {
+  max-width: none;
+  font-size: clamp(2.4rem, 5vw, 4rem);
 }

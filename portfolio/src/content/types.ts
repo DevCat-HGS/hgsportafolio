@@ -1,16 +1,7 @@
 export type Locale = "en" | "es";
 
 /** Single source of truth for the chapter order: drives the rail, the scroll scene and the section anchors. */
-export const CHAPTER_IDS = [
-  "intro",
-  "practice",
-  "startup",
-  "tenure",
-  "selected",
-  "credentials",
-  "stack",
-  "close",
-] as const;
+export const CHAPTER_IDS = ["intro", "practice", "startup", "selected", "credentials", "stack", "close"] as const;
 
 export type ChapterId = (typeof CHAPTER_IDS)[number];
 
@@ -128,6 +119,10 @@ export interface Copy {
   practiceBody: string;
   practiceAside: string;
   bento: readonly Pair[];
+  /** Title of the chapter that holds the current and the previous role behind a switch. */
+  experienceTitle: string;
+  experienceNow: string;
+  experiencePast: string;
   startupEyebrow: string;
   startupCompany: string;
   startupRole: string;

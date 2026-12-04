@@ -2,15 +2,15 @@ import type { Copy } from "../content";
 import { stagger } from "../lib/metro";
 import { asset } from "../lib/asset";
 
-export function Startup({ t }: { t: Copy }) {
+export function StartupBody({ t }: { t: Copy }) {
   return (
     <>
-      <section className="section dark" id="startup">
-        <div className="wrap">
+      <div>
+        <div>
           <div className="section-head">
             <div className="startup-top">
               <img className="app-icon" src={asset("migozz-icon.webp")} alt="" width={72} height={72} />
-              <h2 className="display">{t.startupCompany}</h2>
+              <h3 className="display">{t.startupCompany}</h3>
               <span className="status">
                 <i aria-hidden="true" />
                 {t.startupStatus}
@@ -74,7 +74,7 @@ export function Startup({ t }: { t: Copy }) {
             ))}
           </div>
         </div>
-      </section>
+      </div>
     </>
   );
 }

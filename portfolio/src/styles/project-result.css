@@ -1,18 +1,21 @@
 /* —— Línea de resultado en cada proyecto —— */
-.project .result {
+.compact .result {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.15rem 0.6rem;
-  margin: 0.7rem 0 0;
+  align-items: center;
+  gap: 0.3rem 0.6rem;
+  margin: 0.2rem 0 0;
+  padding-top: 0.7rem;
+  border-top: 1px dashed color-mix(in srgb, var(--lc) 45%, transparent);
   font-weight: 700;
-  font-size: 0.95rem;
+  font-size: 0.9rem;
 }
 
-.project .result span {
-  padding: 0.05rem 0.5rem;
+.compact .result span {
+  padding: 0.12rem 0.55rem;
+  border-radius: 999px;
   font-weight: 800;
-  font-size: 0.74rem;
+  font-size: 0.68rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   background: var(--lc);

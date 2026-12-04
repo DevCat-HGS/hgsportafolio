@@ -1,13 +1,13 @@
 import type { Copy } from "../content";
 
-export function Tenure({ t }: { t: Copy }) {
+export function TenureBody({ t }: { t: Copy }) {
   return (
     <>
-      <section className="tenure" id="tenure">
-        <div className="wrap tenure-sticky">
+      <div>
+        <div className="tenure-sticky">
           <div>
             <span className="status past">{t.tenureStatus}</span>
-            <h2 className="display company">{t.tenureCompany}</h2>
+            <h3 className="display company">{t.tenureCompany}</h3>
             <p className="role">
               {t.tenureRole}
               <br />
@@ -25,7 +25,7 @@ export function Tenure({ t }: { t: Copy }) {
             ))}
           </div>
         </div>
-      </section>
+      </div>
     </>
   );
 }

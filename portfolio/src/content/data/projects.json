@@ -62,7 +62,7 @@
     },
     {
       "id": "cashwin",
-      "category": "empresas",
+      "category": "microempresas",
       "hue": 25,
       "stack": [
         "Unity",
@@ -81,30 +81,6 @@
         "title": "CashWin",
         "dek": "Realtime multiplayer dice. Photon PUN 2, MercadoPago, Unity and C#.",
         "result": "Realtime play, real payments",
-        "client": "Inversiones Amazónica S.A.S."
-      }
-    },
-    {
-      "id": "chaman",
-      "category": "empresas",
-      "hue": 300,
-      "stack": [
-        "React",
-        "Supabase",
-        "Make"
-      ],
-      "es": {
-        "tag": "IA, Ops",
-        "title": "Chaman Tarot",
-        "dek": "Dashboard de lecturas. Predicciones con IA, automatización con Make, datos en Supabase.",
-        "result": "IA y automatización, un panel",
-        "client": "Inversiones Amazónica S.A.S."
-      },
-      "en": {
-        "tag": "AI, Ops",
-        "title": "Chaman Tarot",
-        "dek": "Dashboard for readings. Predictions via AI, automation with Make, data on Supabase.",
-        "result": "AI and automation, one panel",
         "client": "Inversiones Amazónica S.A.S."
       }
     },
@@ -170,16 +146,18 @@
       "es": {
         "tag": "SaaS, POS",
         "title": "Commerce POS",
-        "dek": "Punto de venta como servicio para comercios pequeños.",
+        "dek": "Punto de venta como servicio, desarrollado para DisSoluciones SAS.",
         "result": "En vivo",
-        "alt": "Captura de Commerce POS"
+        "alt": "Captura de Commerce POS",
+        "client": "DisSoluciones SAS"
       },
       "en": {
         "tag": "SaaS, POS",
         "title": "Commerce POS",
-        "dek": "Point of sale as a service for small shops.",
+        "dek": "Point of sale as a service, built for DisSoluciones SAS.",
         "result": "Live",
-        "alt": "Screenshot of Commerce POS"
+        "alt": "Screenshot of Commerce POS",
+        "client": "DisSoluciones SAS"
       }
     },
     {
@@ -239,6 +217,7 @@
     },
     {
       "id": "imeon",
+      "shot": "shots/imeon.webp",
       "own": true,
       "href": "https://imeon.shop/",
       "hue": 200,
@@ -256,7 +235,7 @@
         "points": [
           "Cada celular controlado por su IMEI",
           "Ventas, caja, garantías, permutas y cartera en un solo sistema",
-          "Producto propio con prueba gratis de 7 días"
+          "Pagos con Mercado Pago y prueba gratis de 7 días"
         ]
       },
       "en": {
@@ -268,7 +247,7 @@
         "points": [
           "Every phone tracked by its IMEI",
           "Sales, cash, warranties, trade-ins and receivables in one system",
-          "My own product with a 7-day free trial"
+          "Payments with Mercado Pago and a 7-day free trial"
         ]
       }
     },
@@ -311,6 +290,46 @@
       },
       "case": "portafolio",
       "own": true
+    },
+    {
+      "id": "devpanel",
+      "featured": true,
+      "shot": "shots/devpanel.webp",
+      "code": "https://github.com/DevCat-HGS/DevPanel",
+      "hue": 230,
+      "stack": [
+        "Electron",
+        "TypeScript",
+        "Python",
+        "OpenCV"
+      ],
+      "es": {
+        "tag": "Proyecto personal, Código abierto",
+        "title": "DevPanel",
+        "dek": "Mi app de escritorio de código abierto: tus repos de GitHub, tus proyectos locales, herramientas y Claude Code en un solo panel que se abre con tu rostro.",
+        "result": "Código abierto · pruebas e2e sobre Electron en CI",
+        "alt": "Inicio de DevPanel con builds fallando, pull requests y actividad reciente",
+        "points": [
+          "Login facial con prueba anti-foto, sin guardar fotos",
+          "Instalador propio y actualizaciones automáticas por canal",
+          "Código abierto con pruebas e2e sobre la app real"
+        ]
+      },
+      "en": {
+        "tag": "Personal project, Open source",
+        "title": "DevPanel",
+        "dek": "My open-source desktop app: your GitHub repos, local projects, tools and Claude Code in one panel that opens with your face.",
+        "result": "Open source · e2e tests on Electron in CI",
+        "alt": "DevPanel home with failing builds, pull requests and recent activity",
+        "points": [
+          "Face sign-in with an anti-photo check, no photos stored",
+          "Custom installer and automatic updates by channel",
+          "Open source, with e2e tests on the real app"
+        ]
+      },
+      "case": "devpanel",
+      "own": true,
+      "download": "https://github.com/DevCat-HGS/DevPanel/releases/tag/installer"
     }
   ]
 }

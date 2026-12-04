@@ -17,31 +17,26 @@
       {
         "id": "startup",
         "n": "03",
-        "label": "Startup"
-      },
-      {
-        "id": "tenure",
-        "n": "04",
-        "label": "Cargo"
+        "label": "Experiencia"
       },
       {
         "id": "selected",
-        "n": "05",
+        "n": "04",
         "label": "Proyectos"
       },
       {
         "id": "credentials",
-        "n": "06",
+        "n": "05",
         "label": "Credenciales"
       },
       {
         "id": "stack",
-        "n": "07",
+        "n": "06",
         "label": "Stack"
       },
       {
         "id": "close",
-        "n": "08",
+        "n": "07",
         "label": "Cierre"
       }
     ],
@@ -106,7 +101,7 @@
         "v": "Colombia, Medellín."
       }
     ],
-    "startupEyebrow": "03  —  Startup",
+    "startupEyebrow": "03  —  Experiencia",
     "startupCompany": "MIGOZZ",
     "startupRole": "Desarrollador Full Stack",
     "startupPeriod": "28 sep. 2026 – Actualidad",
@@ -151,7 +146,7 @@
       "Cloud Functions",
       "Stripe"
     ],
-    "tenureEyebrow": "04  —  Cargo",
+    "tenureEyebrow": "03  —  Cargo",
     "tenureStatus": "Anterior",
     "tenureCompany": "Mitsubishi Electric de Colombia",
     "tenureRole": "Aprendiz IT — Desarrollo SAP / SAP Fiori",
@@ -168,10 +163,10 @@
         "body": "Analicé y corregí incidencias en funcionalidades y servicios SAP, con pruebas funcionales antes de cada paso a producción."
       }
     ],
-    "selectedEyebrow": "05  —  Proyectos",
+    "selectedEyebrow": "04  —  Proyectos",
     "selectedTitle": "Software que he desarrollado.",
-    "selectedLead": "Nueve proyectos agrupados por quién los necesitó (empresas, microempresas y proyectos académicos) y, al final, mis productos propios.",
-    "credEyebrow": "06  —  Credenciales",
+    "selectedLead": "Mis productos propios y, debajo, ocho proyectos agrupados por quién los necesitó: empresas, microempresas y proyectos académicos.",
+    "credEyebrow": "05  —  Credenciales",
     "credTitle": "Formación y credenciales.",
     "credLead": "Títulos, cursos y reconocimientos obtenidos en el camino.",
     "credGroups": [
@@ -250,7 +245,7 @@
     "credView": "Ver certificado",
     "credViewShort": "Ver",
     "credClose": "Cerrar",
-    "stackEyebrow": "07  —  Stack",
+    "stackEyebrow": "06  —  Stack",
     "stackTitle": "Herramientas que uso sin pensarlo.",
     "stackGroups": [
       {
@@ -282,7 +277,7 @@
     ],
     "stackView": "Ver",
     "stackHide": "Ocultar",
-    "closeEyebrow": "08  —  Cierre",
+    "closeEyebrow": "07  —  Cierre",
     "closeTitle": "Escríbeme.",
     "closeBody": "Producto, plataformas, sistemas junto a SAP, o un brief raro que necesite una interfaz que funcione. Respondo en español o en inglés.",
     "email": "hdevelopergs@gmail.com",
@@ -376,7 +371,10 @@
         }
       ]
     },
-    "healthLabel": "Auditar en vivo"
+    "healthLabel": "Auditar en vivo",
+    "experienceTitle": "Experiencia",
+    "experienceNow": "Actual",
+    "experiencePast": "Previo"
   },
   "en": {
     "skip": "Skip to content",
@@ -396,31 +394,26 @@
       {
         "id": "startup",
         "n": "03",
-        "label": "Startup"
-      },
-      {
-        "id": "tenure",
-        "n": "04",
-        "label": "Tenure"
+        "label": "Experience"
       },
       {
         "id": "selected",
-        "n": "05",
+        "n": "04",
         "label": "Projects"
       },
       {
         "id": "credentials",
-        "n": "06",
+        "n": "05",
         "label": "Credentials"
       },
       {
         "id": "stack",
-        "n": "07",
+        "n": "06",
         "label": "Stack"
       },
       {
         "id": "close",
-        "n": "08",
+        "n": "07",
         "label": "Close"
       }
     ],
@@ -485,7 +478,7 @@
         "v": "Colombia, Medellín."
       }
     ],
-    "startupEyebrow": "03  —  Startup",
+    "startupEyebrow": "03  —  Experiencia",
     "startupCompany": "MIGOZZ",
     "startupRole": "Full Stack Developer",
     "startupPeriod": "Sep 28, 2026 – Present",
@@ -530,7 +523,7 @@
       "Cloud Functions",
       "Stripe"
     ],
-    "tenureEyebrow": "04  —  Tenure",
+    "tenureEyebrow": "03  —  Tenure",
     "tenureStatus": "Previous",
     "tenureCompany": "Mitsubishi Electric de Colombia",
     "tenureRole": "IT Apprentice — SAP / SAP Fiori development",
@@ -547,10 +540,10 @@
         "body": "Analysed and fixed incidents in SAP features and services, with functional testing before every release to production."
       }
     ],
-    "selectedEyebrow": "05  —  Projects",
+    "selectedEyebrow": "04  —  Projects",
     "selectedTitle": "Software I have built.",
-    "selectedLead": "Nine projects grouped by who needed them (companies, micro-businesses and academic work) and, at the end, my own products.",
-    "credEyebrow": "06  —  Credentials",
+    "selectedLead": "My own products and, below them, eight projects grouped by who needed them: companies, micro-businesses and academic work.",
+    "credEyebrow": "05  —  Credentials",
     "credTitle": "Education and credentials.",
     "credLead": "Degrees, courses and recognitions earned along the way.",
     "credGroups": [
@@ -629,7 +622,7 @@
     "credView": "View certificate",
     "credViewShort": "View",
     "credClose": "Close",
-    "stackEyebrow": "07  —  Stack",
+    "stackEyebrow": "06  —  Stack",
     "stackTitle": "Tools I reach for without thinking.",
     "stackGroups": [
       {
@@ -661,7 +654,7 @@
     ],
     "stackView": "View",
     "stackHide": "Hide",
-    "closeEyebrow": "08  —  Close",
+    "closeEyebrow": "07  —  Close",
     "closeTitle": "Write to me.",
     "closeBody": "Product work, platforms, SAP-adjacent systems, or a strange brief that needs a working interface. I reply in Spanish or English.",
     "email": "hdevelopergs@gmail.com",
@@ -755,6 +748,9 @@
         }
       ]
     },
-    "healthLabel": "Audit it live"
+    "healthLabel": "Audit it live",
+    "experienceTitle": "Experience",
+    "experienceNow": "Current",
+    "experiencePast": "Previous"
   }
 }

@@ -1,14 +1,13 @@
 import { lazy, Suspense, useState } from "react";
 import { copy, type CredItem } from "./content";
 import { Close } from "./components/Close";
+import { Experience } from "./components/Experience";
 import { Credentials } from "./components/Credentials";
 import { Hero } from "./components/Hero";
 import { Nav } from "./components/Nav";
 import { Practice } from "./components/Practice";
 import { Projects } from "./components/Projects";
 import { Stack } from "./components/Stack";
-import { Startup } from "./components/Startup";
-import { Tenure } from "./components/Tenure";
 import { useActiveSection } from "./hooks/useActiveSection";
 import { useLocale } from "./hooks/useLocale";
 import { useReveal } from "./hooks/useReveal";
@@ -40,8 +39,7 @@ export default function App() {
       <main id="main">
         <Hero t={t} />
         <Practice t={t} />
-        <Startup t={t} />
-        <Tenure t={t} />
+        <Experience t={t} />
         <Projects t={t} />
         <Credentials t={t} onOpen={setOpen} />
         <Stack t={t} />
